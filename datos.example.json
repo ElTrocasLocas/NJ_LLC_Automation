@@ -1,0 +1,19 @@
+{
+  "businessName": "Ejemplo LLC",
+  "businessPurpose": "Descripción de actividad",
+  "address": "Dirección de ejemplo",
+  "city": "Ciudad",
+  "zip": "00000",
+  "agentName": "Nombre del agente",
+  "agentEmail": "agente@example.com",
+  "officeAddress": "Dirección de oficina",
+  "officeCity": "Ciudad",
+  "officeZip": "00000",
+  "memberName": "Nombre del miembro",
+  "memberAddress": "Dirección del miembro",
+  "memberCity": "Ciudad",
+  "memberZip": "00000",
+  "firstName": "Nombre",
+  "lastName": "Apellido",
+  "phone": "0000000000"
+}
